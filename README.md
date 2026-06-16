@@ -6,9 +6,9 @@ I am interested in embedded systems, robot control, reinforcement learning, and 
 ## 🔧 Skills
 
 - Programming: C, C++, Python, MATLAB
-- Embedded: STM32, Arduino, BlueFi, CAN, MQTT,ResberryPi
+- Embedded: STM32, Arduino, BlueFi, CAN, MQTT, Raspberry Pi
 - Robotics: robot control, legged robot simulation, mechanical design
-- Tools: VS Code, Git, GitHub, LTspice, MATLAB, Isaac Gym, Pycharm, SolidWorks, Altium Designer
+- Tools: VS Code, Git, GitHub, LTspice, MATLAB, Isaac Gym, PyCharm, SolidWorks, Altium Designer
 
 ## 🚀 Projects
 
