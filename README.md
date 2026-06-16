@@ -6,9 +6,9 @@ I am interested in embedded systems, robot control, reinforcement learning, and 
 ## 🔧 Skills
 
 - Programming: C, C++, Python, MATLAB
-- Embedded: STM32, Arduino, BlueFi, CAN, MQTT
+- Embedded: STM32, Arduino, BlueFi, CAN, MQTT,ResberryPi
 - Robotics: robot control, legged robot simulation, mechanical design
-- Tools: VS Code, Git, GitHub, LTspice, MATLAB, Isaac Gym
+- Tools: VS Code, Git, GitHub, LTspice, MATLAB, Isaac Gym, Pycharm, SolidWorks, Altium Designer
 
 ## 🚀 Projects
 
@@ -17,7 +17,7 @@ Two BlueFi boards communicate through WiFi and MQTT, with custom protocol design
 
 - Tech: CircuitPython, MQTT, WiFi, encryption
 - Role: protocol design, debugging, implementation
-- Repository: coming soon
+- Repository: [bluefi-secure-mqtt](https://github.com/Kevin-991/bluefi-secure-mqtt)
 
 ### 2. Quarter-Car Suspension Control System
 Modeling and control analysis of a single-wheel automotive suspension system.
